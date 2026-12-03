@@ -44,6 +44,6 @@ lecturas, el tiempo medido con `time.perf_counter()` bajó de 2861,818 ms a
 | Rol | Integrante |
 |-----|-----------|
 | Líder de Integración | Luisa Viviana Rueda Ayala |
-| Auditor PEP 8 | Juan Carlos Herrera Pertuz |
-| Redactor Técnico | ELKIN JAVIER DIAZ PERTUZ |
+| Auditor PEP 8 | Juan Carlos Herrera Pertuz (@Juancher) |
+| Redactor Técnico | Elkin Javier Díaz Pertuz (pendiente de usuario de GitHub) |
 | Revisor de Calidad | Disponible |
