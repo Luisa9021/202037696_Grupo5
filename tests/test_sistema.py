@@ -2,12 +2,15 @@
 
 import unittest
 
+from unittest.mock import patch
 from src.control.bombeo import simular_bombeo
 from src.datos.mapa_bme680 import MAPA_BME680, consulta_interactiva
 from src.datos.mapa_bme680 import consultar_registro
 from src.optimizacion.benchmark import filtrar_ruido_termico_cuadratico
-from src.optimizacion.filtro_pt100 import filtrar_ruido_termico
-
+from src.optimizacion.filtro_pt100 import (
+    filtrar_ruido_termico,
+    validar_rango_pt100,
+)
 
 class PruebasBombeo(unittest.TestCase):
     """Verifica la logica de control del tanque."""
@@ -52,6 +55,15 @@ class PruebasFiltroPt100(unittest.TestCase):
             filtrar_ruido_termico_cuadratico(lecturas),
         )
 
+    def test_validar_rango_pt100(self):
+            with patch("builtins.print") as mock_print:
+                validar_rango_pt100([-200.0, 25.5, 850.0])
+                mock_print.assert_not_called()
+
+                validar_rango_pt100([-250.0, 100.0, 900.0])
+                mock_print.assert_called_once_with(
+                    "ALERTA: 2 lecturas fuera de rango."
+                )
 
 if __name__ == "__main__":
     unittest.main()
