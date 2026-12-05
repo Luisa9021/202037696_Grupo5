@@ -1,6 +1,6 @@
-"""Filtro de ruido termico para el transductor RTD PT100 (Tarea 4).
+"""Filtro de ruido térmico para el transductor RTD PT100 (Tarea 4).
 
-Calcula el promedio movil acumulado con una suma acumulada, lo que reduce
+Calcula el promedio móvil acumulado con una suma acumulada, lo que reduce
 la complejidad temporal de O(N^2) a O(N) sin alterar los resultados.
 """
 

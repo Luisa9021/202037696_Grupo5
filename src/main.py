@@ -1,6 +1,6 @@
 """Punto de entrada del sistema integrado (202037696_Grupo5).
 
-Ejecucion: ``python -m src.main``
+Ejecución: ``python -m src.main``
 """
 
 from src.control.bombeo import simular_bombeo

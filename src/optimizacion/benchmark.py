@@ -1,4 +1,4 @@
-"""Medicion de tiempo de CPU: version original (O(N^2)) vs optimizada."""
+"""Medición de tiempo de CPU: versión original (O(N^2)) vs optimizada."""
 
 import time
 
@@ -9,9 +9,9 @@ REPETICIONES = 2000
 
 
 def filtrar_ruido_termico_cuadratico(temperaturas):
-    """Version original ineficiente, conservada solo como referencia.
+    """Versión original ineficiente, conservada solo como referencia.
 
-    Recalcula la suma completa desde cero en cada posicion: O(N^2).
+    Recalcula la suma completa desde cero en cada posición: O(N^2).
     """
     temperaturas_filtradas = []
 

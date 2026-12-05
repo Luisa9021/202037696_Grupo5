@@ -1,1 +1,1 @@
-"""Modulos de control (Tarea 2)."""
+"""Módulos de control (Tarea 2)."""

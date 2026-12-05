@@ -1,4 +1,4 @@
-"""Pruebas basicas de los tres modulos integrados."""
+"""Pruebas básicas de los tres módulos integrados."""
 
 import unittest
 
@@ -13,7 +13,7 @@ from src.optimizacion.filtro_pt100 import (
 )
 
 class PruebasBombeo(unittest.TestCase):
-    """Verifica la logica de control del tanque."""
+    """Verifica la lógica de control del tanque."""
 
     def test_limita_las_lecturas(self):
         self.assertEqual(simular_bombeo(nivel_inicial=10), 53)
@@ -46,7 +46,7 @@ class PruebasMapaBme680(unittest.TestCase):
 
 
 class PruebasFiltroPt100(unittest.TestCase):
-    """Verifica que la version optimizada no altera los resultados."""
+    """Verifica que la versión optimizada no altera los resultados."""
 
     def test_resultados_identicos_a_la_version_original(self):
         lecturas = [110.5, 112.3, 115.8, 111.2, 118.4] * 40
@@ -56,14 +56,15 @@ class PruebasFiltroPt100(unittest.TestCase):
         )
 
     def test_validar_rango_pt100(self):
-            with patch("builtins.print") as mock_print:
-                validar_rango_pt100([-200.0, 25.5, 850.0])
-                mock_print.assert_not_called()
+        with patch("builtins.print") as mock_print:
+            validar_rango_pt100([-200.0, 25.5, 850.0])
+            mock_print.assert_not_called()
 
-                validar_rango_pt100([-250.0, 100.0, 900.0])
-                mock_print.assert_called_once_with(
-                    "ALERTA: 2 lecturas fuera de rango."
-                )
+            validar_rango_pt100([-250.0, 100.0, 900.0])
+            mock_print.assert_called_once_with(
+                "ALERTA: 2 lecturas fuera de rango."
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

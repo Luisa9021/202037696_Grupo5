@@ -1,28 +1,42 @@
 # Auditoría PEP 8 — Grupo 5
 
-- **Auditor:** Juan Carlos Herrera Pertuz
-- **Repositorio:** `Luisa9021/202037696_Grupo5` (rama `principal`)
-- **Alcance revisado:** `src/` y `pruebas/` (incluyendo lógica de control INA219[cite: 3, 6] y mapeo de registros SDM630[cite: 11, 15])
-- **Estándar / Herramienta:** PEP 8 / `flake8`
+- **Auditor:** Juan Carlos Herrera Pertuz (@Juancher)
+- **Repositorio:** `Luisa9021/202037696_Grupo5` (rama `main`)
+- **Alcance revisado:** `src/`, `tests/` y `requirements.txt`
+- **Estándar / herramienta:** PEP 8 / `flake8`
 
-## 1. Criterios evaluados bajo PEP 8 y `flake8`
+## 1. Criterios evaluados
 
-- **Sangría y espacios (`E1xx`, `W191`, `W291`, `W292`, `W293`):** uso de 4 espacios por nivel de indentación, sin tabulaciones mezcladas ni espacios en blanco al final de línea.
-- **Longitud de línea (`E501`):** líneas limitadas a un máximo de 79 caracteres.
-- **Líneas en blanco (`E301`, `E302`, `E303`, `E305`):** separación adecuada entre funciones, clases y bloques principales.
-- **Espaciado en operadores y expresiones (`E225`, `E231`, `E251`):** espacios consistentes alrededor de operadores y tras comas/dos puntos.
-- **Importaciones y variables (`F401`, `F841`, `E402`):** ausencia de importaciones no utilizadas o variables asignadas sin uso.
+- **Sangría (`E1xx`):** 4 espacios por nivel, sin tabulaciones.
+- **Longitud de línea (`E501`):** máximo 79 caracteres.
+- **Líneas en blanco (`E301`, `E302`, `E303`, `E305`):** dos líneas entre
+  funciones o clases de nivel superior y antes del bloque principal.
+- **Espacios en operadores y comas (`E225`, `E231`, `E251`).**
+- **Importaciones y variables (`F401`, `F841`):** sin importaciones ni
+  variables sin uso.
+- **Nomenclatura:** variables y funciones en `snake_case`.
+- **Consistencia ortográfica:** docstrings y comentarios con las mismas
+  tildes que los mensajes que imprime el sistema.
 
-## 2. Resumen de hallazgos y acciones
+## 2. Hallazgos y acciones
 
-| Archivo / Módulo | Regla / Categoría | Observación de estilo / calidad | Acción recomendada / aplicada | Estado |
+| Archivo | Regla | Hallazgo | Acción aplicada | Estado |
 | :--- | :--- | :--- | :--- | :--- |
-| `src/` (módulos de control y datos) | `E501` / `E302` / `W292` | Revisión de longitud de línea, separación de bloques y salto de línea final | Ajustar líneas largas, espaciado y fin de archivo a PEP 8 | Revisado |
-| `pruebas/` (scripts de prueba y validación) | `E302` / `F401` / `W291` | Verificación de estructura de funciones de prueba y limpieza de espacios/imports | Estandarizar formato según `flake8` | Revisado |
+| `tests/test_sistema.py` | `E117` | El cuerpo de `test_validar_rango_pt100` tenía 12 espacios en lugar de 8 (sobre-indentado) | Reindentado a 4 espacios por nivel | Corregido |
+| `tests/test_sistema.py` | `E305` | Una sola línea en blanco antes de `if __name__ == "__main__":` | Se agregaron dos líneas en blanco | Corregido |
+| `src/` (6 módulos `.py`), `tests/test_sistema.py` y `requirements.txt` | Ortografía | Docstrings y comentarios sin tildes ("hidroelectrico", "termico", "version", "medicion"), mientras los mensajes de salida sí las llevan | Se agregaron las tildes; los identificadores de código se mantienen sin tildes | Corregido |
 
-## 3. Ejecución y verificación con `flake8`
+El resto de los módulos (`main.py`, `bombeo.py`, `mapa_bme680.py`,
+`benchmark.py`, `filtro_pt100.py`) no presentó infracciones de longitud de
+línea, sangría ni nomenclatura.
 
-Para registrar la salida literal de tu entorno local o de CI, ejecuta:
+## 3. Verificación
 
-```bash
-flake8 src pruebas --statistics --show-source
+    pip install flake8
+    flake8 src tests
+
+Resultado después de las correcciones: sin salida (0 errores).
+
+    python -m unittest discover -s tests -t .
+
+Resultado: `Ran 9 tests ... OK`.

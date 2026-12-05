@@ -1,1 +1,1 @@
-"""Algoritmos optimizados y medicion de CPU (Tarea 4)."""
+"""Algoritmos optimizados y medición de CPU (Tarea 4)."""

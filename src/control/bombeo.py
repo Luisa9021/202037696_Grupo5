@@ -1,4 +1,4 @@
-"""Control del sistema de bombeo hidroelectrico (Escenario 3, Tarea 2).
+"""Control del sistema de bombeo hidroeléctrico (Escenario 3, Tarea 2).
 
 El nivel del tanque, expresado en porcentaje, determina el estado de la
 bomba. Los niveles exactos de 0 % y 100 % se tratan como falla del sensor.

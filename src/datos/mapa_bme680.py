@@ -1,6 +1,6 @@
 """Diccionario de registros del sensor BME680 (Escenario 1, Tarea 3).
 
-Cada direccion hexadecimal es una clave unica y contiene las subclaves
+Cada dirección hexadecimal es una clave única y contiene las subclaves
 ``status``, ``calib_val`` y ``limit``.
 """
 
@@ -46,7 +46,7 @@ def mostrar_registro(registro):
 def consulta_interactiva(max_intentos=MAX_INTENTOS, entrada=input):
     """Pide direcciones hasta encontrar una o agotar los intentos.
 
-    Retorna el registro encontrado o None si se alcanzo el limite.
+    Retorna el registro encontrado o None si se alcanzó el límite.
     """
     intentos = max_intentos
 

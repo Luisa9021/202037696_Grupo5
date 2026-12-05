@@ -1,1 +1,1 @@
-"""Sistema integrado de control y datos para automatizacion industrial."""
+"""Sistema integrado de control y datos para automatización industrial."""
