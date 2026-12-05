@@ -15,6 +15,9 @@ Distancia (UNAD), bajo la metodología de Aprendizaje Basado en Retos (ABR).
 | `src/optimizacion/` | Filtro PT100 optimizado y comparación de CPU (Tarea 4) |
 | `tests/` | Pruebas automáticas de los módulos |
 | `docs/metricas_cpu.md` | Tiempos de CPU antes y después de la optimización |
+| `docs/articulo_final.md` | Texto del artículo de sustentación |
+| `docs/auditoria_pep8.md` | Auditoría de estilo PEP 8 del sistema |
+| `docs/revision_calidad.md` | Revisión de calidad de ortografía y formato |
 
 ## Ejecución
 
@@ -38,6 +41,12 @@ Para correr las pruebas:
 El filtro del transductor PT100 pasó de complejidad O(N²) a O(N). Con 10.000
 lecturas, el tiempo medido con `time.perf_counter()` bajó de 2861,818 ms a
 2,931 ms (99,90 % menos). Detalle en `docs/metricas_cpu.md`.
+
+## Realimentación técnica
+
+La realimentación del grupo sobre la calidad de los commits y el orden
+estructural del proyecto está registrada en el
+[Issue #1](https://github.com/Luisa9021/202037696_Grupo5/issues/1).
 
 ## Roles
 
