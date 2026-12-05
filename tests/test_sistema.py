@@ -12,6 +12,7 @@ from src.optimizacion.filtro_pt100 import (
     validar_rango_pt100,
 )
 
+
 class PruebasBombeo(unittest.TestCase):
     """Verifica la lógica de control del tanque."""
 
