@@ -1,7 +1,6 @@
 # Sistema integrado de control y diccionarios de datos en Python para automatización industrial
 
-Luisa Viviana Rueda Ayala y Elkin Javier Díaz Pertuz
-Universidad Nacional Abierta y a Distancia (UNAD), Lenguajes Interpretados (202037696), Grupo 5
+Luisa Viviana Rueda Ayala (Cód. 1081802167), Juan Carlos Herrera Pertuz, Elkin Javier Díaz Pertuz y Valentina Jazmín Castro Soto
 
 ## Resumen
 
@@ -37,3 +36,17 @@ La integración modular consolidó tres módulos independientes en un repositori
 ## Reflexión DUA
 
 Bajo el marco del Diseño Universal para el Aprendizaje (CAST, 2024), la arquitectura buscó ser accesible y flexible para operarios con distintas capacidades: los umbrales y límites son constantes con nombre y parámetros configurables en lugar de valores fijos, el menú numérico ofrece una única acción por opción, y cada estado (falla, nivel bajo, alerta de rango, intentos restantes) se comunica con mensajes claros en español.
+
+## Referencias
+
+Departamento de Ingeniería Eléctrica & Roldan Blay. (2021). *Google Colaboratory*. https://colab.research.google.com/
+
+International Electrotechnical Commission. (2022). *Industrial platinum resistance thermometers and platinum temperature sensors* (IEC 60751). IEC.
+
+Python Software Foundation. (s. f.). *PEP 8 – Style guide for Python code*. https://peps.python.org/pep-0008/
+
+Python Software Foundation. (s. f.). *unittest — Unit testing framework*. https://docs.python.org/3/library/unittest.html
+
+Universidad Nacional Abierta y a Distancia. (2026). *Guía de aprendizaje – Tarea 5: Proyecto en GitHub y Artículo de Sustentación (Curso Lenguajes Interpretados, código 202037696)*. UNAD.
+
+van Rossum, G., Warsaw, B., & Coghlan, N. (2001). *PEP 8 – Style guide for Python code*. Python Software Foundation. https://peps.python.org/pep-0008/
